@@ -1,0 +1,6 @@
+names = input("Ismlarin probel bilan ajratib kiriting: ").split()
+new_names = " - ".join(names)
+print(names[0], names[-1])
+names.reverse()
+print(names)
+print(new_names)
